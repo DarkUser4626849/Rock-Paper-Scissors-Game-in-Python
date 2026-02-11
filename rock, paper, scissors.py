@@ -1,26 +1,22 @@
-#Rock, Paper, Scissors Game
-import random
+# Rock, Paper, Scissors Game
+import random   #imports ´random` library
 
-user_action = input("Enter choice rock, paper or scissors: ") # choice of movements
-possible_action = ["rock", "paper", "scissors"] # options
-computer_action = random.choice (possible_action)
-print(f"\nyou chose {user_action}, computer choce {computer_action}.\n")
+computer_choice = random.choice(["rock", "paper", "scissors"])  # choice of game
 
-if user_action == computer_action: # Tie, Neither is Winner
-    print(f"Both players selected {user_action}. Its a tie")
-elif user_action == "rock":
-    if computer_action == "scissors":
-        print("Rock smashes scissors! You win!")
-else:
-    print("Paper covers rock! You Lose!")
-if user_action == "paper":
- if computer_action == "rock":
-    print("Paper covers rock! You win!")
-else:
-    print("Scissors cuts paper! You lose!")
-if user_action == "scissors":
- if computer_action == "paper":
-    print("Scissors cuts paper! You win!")
-else:
-    print("Rock smashes scissors!, You lose!")
+player_choice = input("rock, paper or scissors?: ")   # player_choice
 
+if player_choice == "rock":
+    print(f"player chose: ", player_choice)     # if player_choice = ´rock´, computer prints own answer
+    print(f"computer chose: ", computer_choice)
+if player_choice == "paper":
+    print("player chose: ", player_choice)      # if player_choice = ´paper´ computer prints own asnwer
+    print("computer chose: ", computer_choice)
+if player_choice == "scissors":
+    print("player chose: ", player_choice)      # if player_choice =  `scissors´ computer prints own answer
+    print("computer chose: ", computer_choice)
+if player_choice > computer_choice:
+    print("player wins")
+else:                                          # if player_choice have a difference from computer_choice computer prints: player wins, otherwise: computer wins
+    print("computer wins")
+if player_choice == computer_choice:           # if player_choice and computer_choice are the same, computer prints: even
+    print("even")
